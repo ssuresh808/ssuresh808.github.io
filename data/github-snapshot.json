@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-08T09:33:11Z",
+  "fetchedAt": "2026-11-30T21:48:30Z",
   "repos": [
     {
       "fullName": "ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature",
@@ -7,18 +7,18 @@
       "description": null,
       "primaryLanguage": "Python",
       "stars": 0,
-      "updatedAt": "2026-09-15T06:29:54Z",
-      "etag": "W/\"6f68a452fc6304b2c044246d8bceb05065847c9e7d8d62195e96e384cffbb333\"",
+      "updatedAt": "2026-11-09T05:02:09Z",
+      "etag": "W/\"632a7c0b368a2d47750a6099fe8847dd47f78cb17c92c6482d23d7719cec584d\"",
       "stale": false
     },
     {
       "fullName": "ssuresh808/LifeLens",
       "htmlUrl": "https://github.com/ssuresh808/LifeLens",
       "description": "Berry, a friendly robot helper in a cross-platform PWA. Cook real recipes from whatever is in your fridge, scan bills, gadgets, and labels with your camera, and ask anything to get clear steps with cited sources. React frontend, FastAPI backend, schema-locked AI output.",
-      "primaryLanguage": "Python",
+      "primaryLanguage": "JavaScript",
       "stars": 0,
-      "updatedAt": "2026-08-31T18:26:00Z",
-      "etag": "W/\"c219b02af8f54499fc43497d661a4dee87d99abb93593872d9fc09f5376c3d54\"",
+      "updatedAt": "2026-11-29T21:24:12Z",
+      "etag": "W/\"ccdd3057005dd3f85a46f7199dd66497fb37f216bc2cedf21d0626315252b4ba\"",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "primaryLanguage": "Python",
       "stars": 0,
       "updatedAt": "2026-05-07T19:35:54Z",
-      "etag": "W/\"6fa7520021a73107fffc7462b1c654f1e3251c132d7521cbc9963a3165f27000\"",
+      "etag": "W/\"fd934ac9c7b2f5f2703b72686d093ad53b29649aa0bf0550bc82bc5cb2349adb\"",
       "stale": false
     },
     {
@@ -37,8 +37,8 @@
       "description": "A smart CLI tool that organizes cluttered directories",
       "primaryLanguage": "Python",
       "stars": 0,
-      "updatedAt": "2026-03-25T20:10:59Z",
-      "etag": "W/\"7aed99e939de3d924e38a4d2afdf92eecb8b1cf3e13fda9e4616d2d99bb5e992\"",
+      "updatedAt": "2026-11-09T05:02:13Z",
+      "etag": "W/\"ad2a1621b93e46945e246273a3b3938e4f2e0f6e30a2d0e60d55ec56c9167884\"",
       "stale": false
     }
   ]
