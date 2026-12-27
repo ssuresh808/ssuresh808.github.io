@@ -50,11 +50,15 @@ test.describe('project detail pages', () => {
     expect(await page.locator('body').innerText()).not.toMatch(/\b0\.48\b|\b0\.65\b/);
   });
 
-  test('a paused demo shows the link together with the note', async ({ page }) => {
+  test('the live demo is linked with no paused notice on the page or its card', async ({ page }) => {
     await page.goto('/projects/lifelens/');
-    const demo = page.getByRole('link', { name: /Live app/ });
+    const demo = page.getByRole('link', { name: /^Live app \(opens/ });
     await expect(demo).toHaveAttribute('href', 'https://lifelens-two.vercel.app');
-    await expect(page.getByText(/API is paused/)).toBeVisible();
+    await expect(page.locator('body')).not.toContainText(/paused/i);
+    await page.goto('/projects/');
+    const card = page.getByTestId('project-card').filter({ hasText: 'LifeLens' });
+    await expect(card).toContainText('Live demo');
+    await expect(card).not.toContainText(/paused/i);
   });
 
   test('synthetic numbers are labeled in the same row', async ({ page }) => {

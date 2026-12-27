@@ -16,8 +16,7 @@ coverImage: /projects/lifelens-scan.webp
 coverAlt: Screenshot of the LifeLens web app on a phone-sized screen, showing the Berry robot mascot and the Cook, Scan, and Ask tabs.
 repo: ssuresh808/LifeLens
 demoUrl: https://lifelens-two.vercel.app
-demoStatus: paused
-demoNote: The web app is live, but its API is paused while hosting is reworked, so Scan and Chat return an error right now.
+demoStatus: live
 links:
   - label: Architecture and six design decisions (docs/ARCHITECTURE.md)
     url: https://github.com/ssuresh808/LifeLens/blob/main/docs/ARCHITECTURE.md
@@ -55,4 +54,4 @@ This is a product, so the evidence is the software rather than a benchmark: a li
 
 ## Tradeoffs and next steps
 
-Free-tier API hosting sleeps when idle and is currently paused, which is why the demo note above exists. The roadmap in the repo covers streaming responses, on-device caching, multi-image scans, and conversation follow-ups.
+The API runs on free-tier hosting that sleeps when idle, so the first request after a quiet spell can take up to a minute. The app says so while it waits. The roadmap in the repo covers streaming responses, on-device caching, multi-image scans, and conversation follow-ups.
