@@ -7,16 +7,16 @@
   end: '2024-05'
   kind: internship
   highlights:
-    - Fine-tuned BERT (PyTorch, Hugging Face Transformers) on a financial-text corpus and shipped its embeddings as the semantic-matching layer over a 1,000-pair advisor-validated Q&A bank, powering a conversational guidance feature for production users.
+    - Fine-tuned BERT (PyTorch, Hugging Face Transformers) on a financial-text corpus and shipped its embeddings as the semantic-matching layer over a 1,000-pair advisor-validated Q&A bank, powering a guidance chatbot released to FitBUX employees as an internal beta.
     - Built the Python and SQL data pipelines that assembled the 1,000+ advisor-validated records behind the model.
     - "Owned production deployment end to end: migrated the service from GCP Vertex AI to AWS EC2 and S3 and stood up CloudWatch monitoring for the live service."
   caseStudy: false
-  stack: [BERT, PyTorch, Hugging Face Transformers, Python, SQL, Flask, Tkinter, AWS EC2, Elastic Beanstalk, S3, CloudWatch, GCP]
+  stack: [BERT, PyTorch, Hugging Face Transformers, Python, SQL, FastAPI, Tkinter, AWS EC2, Elastic Beanstalk, S3, CloudWatch, GCP]
   summary: >-
     FitBUX is a fintech that helps people plan around student loans, retirement, and investing.
     Its human advisors were answering the same routine questions over and over. My project was a
     chatbot that could handle those questions so the advisors could spend their time on the
-    complex cases. I built it with BERT in PyTorch, served it through Flask, and took it from a
+    complex cases. I built it with BERT in PyTorch, served it through FastAPI, and took it from a
     laptop prototype to a monitored service on AWS.
   note: The code belongs to FitBUX, so there is no public repository. This account comes from my project write-up.
   sections:
@@ -33,10 +33,10 @@
         - Tokenized the pairs with the BERT tokenizer, fine-tuned on the Q&A set, and tuned learning rate, batch size, and epochs against a held-out validation set to catch overfitting.
         - Trained on cloud GPU machines, first a Google Compute Engine deep learning VM with data in Cloud Storage under a service account, then an AWS EC2 machine learning image with CUDA and checkpoints in S3 behind IAM roles.
     - heading: Serving
-      brief: Flask APIs matched a user's question to the closest validated answer, and a Tkinter desktop app ran live demos.
+      brief: FastAPI endpoints matched a user's question to the closest validated answer, and a Tkinter desktop app ran live demos.
       items:
         - Used the fine-tuned embeddings as the matching layer, so a user's question is matched to the closest advisor-validated answer rather than generated from scratch.
-        - Built the Flask APIs that take a question and return the matched answer, and a Tkinter desktop interface for live demos with session logging.
+        - Built the FastAPI endpoints that take a question and return the matched answer, and a Tkinter desktop interface for live demos with session logging.
         - Tested the chat interface, the APIs, and the model together before anyone outside the team saw it.
     - heading: Deployment
       brief: Started on Vertex AI, then moved to AWS EC2 behind Elastic Beanstalk with CloudWatch logging and monitoring.
@@ -46,5 +46,5 @@
     - heading: Testing and what came after
       brief: Employee beta, feedback on accuracy and usability, chat-log review, and a plan for periodic retraining.
       items:
-        - Ran a demonstration release with FitBUX employees, collected feedback on usability and answer accuracy, and iterated on both the model and the interface.
+        - Ran a demonstration release with FitBUX employees, collected feedback on usability and answer accuracy, and iterated on both the model and the interface. During my internship its users were FitBUX employees, not customers.
         - Reviewed chat logs to track how the bot performed, and set up the model for periodic retraining as new questions and answers came in.

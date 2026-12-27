@@ -61,3 +61,15 @@ test('the FitBUX entry on the about page tells the fuller story; the home page k
   await page.goto('/');
   await expect(page.locator('#experience-fitbux')).not.toContainText('service account');
 });
+
+test('the FitBUX account says employees used the chatbot and names FastAPI, on both pages', async ({ page }) => {
+  for (const path of ['/', '/about/']) {
+    await page.goto(path);
+    const entry = page.locator('#experience-fitbux');
+    await expect(entry).toContainText('released to FitBUX employees as an internal beta');
+    await expect(entry).not.toContainText(/production users|customer-facing/i);
+    await expect(entry).toContainText('FastAPI');
+    await expect(entry).not.toContainText('Flask');
+  }
+  await expect(page.locator('#experience-fitbux')).toContainText('its users were FitBUX employees, not customers');
+});
