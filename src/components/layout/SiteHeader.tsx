@@ -1,7 +1,6 @@
 import Link from 'next/link';
-import { Download } from 'lucide-react';
+import { Download, House } from 'lucide-react';
 import { navItems } from '@/config/navigation';
-import { site } from '@/config/site';
 import { MobileMenu } from './MobileMenu';
 import { ThemeToggle } from './ThemeToggle';
 
@@ -41,8 +40,12 @@ export function SiteHeader({ resumeHref, resumeDownloadName }: Props) {
         Skip to content
       </a>
       <div className="mx-auto flex max-w-site items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-        <Link href="/" className="font-semibold tracking-tight text-ink">
-          {site.name}
+        <Link
+          href="/"
+          className="inline-flex items-center gap-1.5 rounded-button border border-border bg-surface px-3 py-1.5 text-sm font-medium text-ink hover:border-accent"
+        >
+          <House size={16} aria-hidden="true" />
+          Home
         </Link>
         <div className="flex items-center gap-3">
           <div className="hidden items-center gap-6 sm:flex">

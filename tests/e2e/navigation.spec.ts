@@ -41,3 +41,16 @@ test('unknown routes show the 404 page with a way home', async ({ page }) => {
   await page.getByRole('link', { name: 'Back to home' }).click();
   await expect(page).toHaveURL(/\/$/);
 });
+
+test('the header starts with a Home button that leads back from any page', async ({ page }) => {
+  for (const path of ['/projects/lifelens/', '/about/', '/notes/']) {
+    await page.goto(path);
+    const header = page.getByRole('banner');
+    await expect(header).not.toContainText('Suraj Suresh');
+    const home = header.getByRole('link', { name: 'Home', exact: true });
+    await expect(home).toBeVisible();
+    await home.click();
+    await expect(page).toHaveURL(/\/$/);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Suraj Suresh');
+  }
+});
