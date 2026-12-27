@@ -10,6 +10,14 @@ test('hero states who, what, and what is being sought', async ({ page }) => {
   await expect(page.getByRole('link', { name: /Download résumé/ })).toHaveAttribute('href', '/resume.pdf');
 });
 
+test('the introduction gives the graduation date and the FitBUX experience comes before the case studies', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText(/graduating December 2027/)).toBeVisible();
+  await expect(page.locator('body')).not.toContainText('2028');
+  const sections = await page.locator('main section[id]').evaluateAll((els) => els.map((el) => el.id));
+  expect(sections).toEqual(['experience', 'work', 'skills', 'education']);
+});
+
 test('exactly three featured cards link to their case studies', async ({ page }) => {
   await page.goto('/');
   const cards = page.getByTestId('project-card');

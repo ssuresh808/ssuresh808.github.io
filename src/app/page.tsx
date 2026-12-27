@@ -37,21 +37,21 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
       <Hero profile={profile} />
-      <Section id="work" eyebrow="Selected work" title="Three case studies">
+      <Section id="experience" eyebrow="Experience" title="A year of production ML at FitBUX">
+        <ExperienceTimeline entries={experience} compact />
+      </Section>
+      <Section
+        id="work"
+        eyebrow="Selected work"
+        title="Three case studies"
+        className="border-t border-border bg-surface"
+      >
         <FeaturedProjectGrid projects={featured} />
         <p className="mt-6 text-sm">
           <Link href="/projects/" className="font-medium text-accent underline underline-offset-4">
             All projects
           </Link>
         </p>
-      </Section>
-      <Section
-        id="experience"
-        eyebrow="Experience"
-        title="A year of production ML at FitBUX"
-        className="border-t border-border bg-surface"
-      >
-        <ExperienceTimeline entries={experience} compact />
       </Section>
       <Section id="skills" eyebrow="Skills" title="Skills and where I used them">
         <SkillEvidence groups={skills} experience={experience} projectTitles={titles} compact />
