@@ -61,6 +61,18 @@ test.describe('project detail pages', () => {
     await expect(card).not.toContainText(/paused/i);
   });
 
+  test('the LifeLens page describes the guards and checks the app has today', async ({ page }) => {
+    await page.goto('/projects/lifelens/');
+    const main = page.getByRole('main');
+    await expect(main).toContainText('rate-limits per visitor and per network, enforces a daily budget');
+    await expect(main).toContainText('More than 400 automated tests');
+    await expect(main).toContainText('sends nine real requests through the app and makes 32 pass or fail assertions');
+    await expect(main).toContainText('Answers are held to a JSON schema as they are written');
+    await expect(main).toContainText('growing the answer check from nine cases to fifty');
+    await expect(main.getByRole('link', { name: /^Architecture and design decisions/ })).toBeVisible();
+    await expect(main).not.toContainText(/per IP|per-IP|six design decisions|parsed tolerantly|free-tier/);
+  });
+
   test('synthetic numbers are labeled in the same row', async ({ page }) => {
     await page.goto('/projects/person-of-interest/');
     const rows = page.getByRole('table', { name: 'Evidence' }).getByRole('row');
