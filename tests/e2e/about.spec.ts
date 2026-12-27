@@ -5,7 +5,7 @@ test('about page carries the full experience, education, training, and skills', 
   await expect(page.getByRole('heading', { level: 1 })).toContainText('About');
   await expect(page.locator('#experience')).toContainText('FitBUX');
   await expect(page.locator('#experience')).toContainText('CloudWatch');
-  await expect(page.locator('#education')).toContainText('Expected Spring 2028');
+  await expect(page.locator('#education')).toContainText('Expected December 2027');
   await expect(page.locator('#education')).toContainText('Relevant coursework');
   await expect(page.locator('#training')).toContainText('ByteByteGo');
   await expect(page.locator('#training')).toContainText('SupportVectors');
