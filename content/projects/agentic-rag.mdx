@@ -14,28 +14,28 @@ collaboration: solo
 tags: [Python, LangGraph, Qdrant, FastAPI, Docker, RAGAS, 'Weights & Biases', Ollama]
 coverImage: /projects/agentic-rag-architecture.svg
 coverAlt: Architecture diagram. A question enters a FastAPI service that routes to single-shot RAG or a LangGraph ReAct agent. Both retrieve from a Qdrant collection built from an arXiv corpus with dense plus BM25 hybrid search, generate with Qwen2.5-14B through Ollama, and return an answer with citations to a Streamlit UI.
-repo: ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature
+repo: ssuresh808/agentic-rag
 demoStatus: none
 links:
   - label: Retrieval experiments (docs/experiments.md)
-    url: https://github.com/ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature/blob/main/docs/experiments.md
+    url: https://github.com/ssuresh808/agentic-rag/blob/main/docs/experiments.md
   - label: Architecture decision records (docs/decisions.md)
-    url: https://github.com/ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature/blob/main/docs/decisions.md
+    url: https://github.com/ssuresh808/agentic-rag/blob/main/docs/decisions.md
   - label: Architecture notes (docs/architecture.md)
-    url: https://github.com/ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature/blob/main/docs/architecture.md
+    url: https://github.com/ssuresh808/agentic-rag/blob/main/docs/architecture.md
 evidence:
   - label: Hybrid retrieval, MRR
     value: 0.594 to 0.639
     method: rag-mini-wikipedia, 3,200 passages, 300 factoid questions, relevance measured as answer-string containment. Dense bge-large alone vs dense plus BM25 hybrid.
-    sourceUrl: https://github.com/ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature/blob/main/docs/experiments.md
+    sourceUrl: https://github.com/ssuresh808/agentic-rag/blob/main/docs/experiments.md
   - label: Hybrid retrieval, Hit@5
     value: 0.697 to 0.717
     method: Same benchmark and configurations as the MRR row.
-    sourceUrl: https://github.com/ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature/blob/main/docs/experiments.md
+    sourceUrl: https://github.com/ssuresh808/agentic-rag/blob/main/docs/experiments.md
   - label: Reranker effect on MRR
     value: 0.639 to 0.520
     method: bge-reranker-base cross-encoder, fetch 20 then keep top 5, same benchmark. Traced to a mismatch between the answer-containment metric and the reranker objective, so reranking is off by default.
-    sourceUrl: https://github.com/ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature/blob/main/docs/experiments.md
+    sourceUrl: https://github.com/ssuresh808/agentic-rag/blob/main/docs/experiments.md
 ---
 
 ## Problem

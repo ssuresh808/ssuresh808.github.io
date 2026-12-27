@@ -18,7 +18,7 @@ const validProject = {
   tags: ['Python', 'LangGraph'],
   coverImage: '/projects/agentic-rag-architecture.svg',
   coverAlt: 'Architecture diagram from corpus to cited answer',
-  repo: 'ssuresh808/Agentic-RAG-System-over-LLM-Inference-Optimization-Literature',
+  repo: 'ssuresh808/agentic-rag',
   demoStatus: 'none',
   links: [],
   evidence: [
