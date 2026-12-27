@@ -37,7 +37,7 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
       <Hero profile={profile} />
-      <Section id="experience" eyebrow="Experience" title="A year of production ML at FitBUX">
+      <Section id="experience" eyebrow="Experience" title="A year of ML work at FitBUX">
         <ExperienceTimeline entries={experience} compact />
       </Section>
       <Section

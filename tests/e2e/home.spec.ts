@@ -14,6 +14,9 @@ test('the introduction gives the graduation date and the FitBUX experience comes
   await page.goto('/');
   await expect(page.getByText(/graduating December 2027/)).toBeVisible();
   await expect(page.locator('body')).not.toContainText('2028');
+  await expect(page.getByText(/A year of ML work at a fintech startup/)).toBeVisible();
+  await expect(page.getByRole('heading', { level: 2, name: 'A year of ML work at FitBUX' })).toBeVisible();
+  await expect(page.locator('main')).not.toContainText('production ML');
   const sections = await page.locator('main section[id]').evaluateAll((els) => els.map((el) => el.id));
   expect(sections).toEqual(['experience', 'work', 'skills', 'education']);
 });
