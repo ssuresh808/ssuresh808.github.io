@@ -1,44 +1,44 @@
 {
-  "fetchedAt": "2026-12-21T18:24:10Z",
+  "fetchedAt": "2026-12-28T19:36:51Z",
   "repos": [
     {
       "fullName": "ssuresh808/agentic-rag",
       "htmlUrl": "https://github.com/ssuresh808/agentic-rag",
-      "description": null,
+      "description": "Research assistant that answers questions about LLM inference papers and cites its sources. LangGraph agent, hybrid retrieval in Qdrant, FastAPI, and a 300-question retrieval benchmark.",
       "primaryLanguage": "Python",
       "stars": 0,
-      "updatedAt": "2026-11-09T05:02:09Z",
-      "etag": "W/\"ae56438d5480a7f88de68ce328a37a5ecf2db6694ce608080c2503cb949c0203\"",
+      "updatedAt": "2026-12-27T06:01:07Z",
+      "etag": "W/\"f7554ad61e3d60f6d250d91cedbd5f49e7a7c0b54776509d13dcceb242f26ef2\"",
       "stale": false
     },
     {
       "fullName": "ssuresh808/LifeLens",
       "htmlUrl": "https://github.com/ssuresh808/LifeLens",
-      "description": "Berry, a friendly robot helper in a cross-platform PWA. Cook real recipes from whatever is in your fridge, scan bills, gadgets, and labels with your camera, and ask anything to get clear steps with cited sources. React frontend, FastAPI backend, schema-locked AI output.",
+      "description": "Deployed multimodal assistant that explains photos of bills, error codes, and labels. React PWA, FastAPI back end, schema-checked answers, rate limits, a daily cost cap, and automated tests.",
       "primaryLanguage": "JavaScript",
       "stars": 0,
-      "updatedAt": "2026-11-29T21:24:12Z",
-      "etag": "W/\"7e4660ef99d3d70ebc9f30f866d886eef4743d4c58f1991c598e82e793385e9a\"",
+      "updatedAt": "2026-12-27T06:29:38Z",
+      "etag": "W/\"2b3080cb7d76073cdcbebe841ed738d44801b649e8f53a08d60403656a12b796\"",
       "stale": false
     },
     {
       "fullName": "ssuresh808/Person-Of-Interest",
       "htmlUrl": "https://github.com/ssuresh808/Person-Of-Interest",
-      "description": "Multimodal face retrieval with vision-language reasoning",
+      "description": "Face retrieval from a written description, with an explanation for each match. SigLIP-2, FAISS, and Qwen2.5-VL. Pipeline tested on synthetic data.",
       "primaryLanguage": "Python",
       "stars": 0,
       "updatedAt": "2026-05-07T19:35:54Z",
-      "etag": "W/\"74d70461070f69572ee0bf5330f629a13ef240b8dcc401422335b7dec68e458d\"",
+      "etag": "W/\"87d727c191754b674122d0f474915eed90fdd6102d43600d558e0864da8d68a1\"",
       "stale": false
     },
     {
       "fullName": "ssuresh808/sortwise",
       "htmlUrl": "https://github.com/ssuresh808/sortwise",
-      "description": "A smart CLI tool that organizes cluttered directories",
+      "description": "Python command-line tool that sorts a messy folder by type, date, or custom rules. Dry-run preview, an undo script for every run, and no dependencies.",
       "primaryLanguage": "Python",
       "stars": 0,
-      "updatedAt": "2026-11-09T05:02:13Z",
-      "etag": "W/\"6df41fbea60e88e1887bc050ed96334a8595201062a457e3bfdce3dc1bc3d5b3\"",
+      "updatedAt": "2026-12-27T05:57:27Z",
+      "etag": "W/\"f79e6c4c40cb21ad230921cd7cd2c8c6bd30d9771be1f4489eb99a35ba45002a\"",
       "stale": false
     }
   ]
