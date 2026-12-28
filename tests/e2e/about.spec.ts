@@ -62,14 +62,21 @@ test('the FitBUX entry on the about page tells the fuller story; the home page k
   await expect(page.locator('#experience-fitbux')).not.toContainText('service account');
 });
 
-test('the FitBUX account says employees used the chatbot and names FastAPI, on both pages', async ({ page }) => {
+test('the FitBUX highlights are the three lines in the résumé the site serves, and the account names FastAPI, on both pages', async ({ page }) => {
+  // Word for word what public/resume.pdf says under FitBUX, so the page and the download tell one story.
+  const resumeLines = [
+    'Built the Python and SQL data pipelines that assembled 1,000+ advisor-validated financial Q&A records, the dataset behind a production customer-guidance feature.',
+    'Fine-tuned BERT (PyTorch, Hugging Face Transformers) on a financial-text corpus and used its embeddings to match customer questions to a 1,000-pair advisor-validated answer bank in production.',
+    'Owned production deployment end to end: moved the model service from GCP Vertex AI to AWS (EC2, S3) and set up CloudWatch monitoring of the live service.',
+  ];
   for (const path of ['/', '/about/']) {
     await page.goto(path);
     const entry = page.locator('#experience-fitbux');
-    await expect(entry).toContainText('released to FitBUX employees as an internal beta');
-    await expect(entry).not.toContainText(/production users|customer-facing/i);
+    for (const line of resumeLines) {
+      await expect(entry).toContainText(line);
+    }
+    await expect(entry).not.toContainText(/internal beta|not customers/i);
     await expect(entry).toContainText('FastAPI');
     await expect(entry).not.toContainText('Flask');
   }
-  await expect(page.locator('#experience-fitbux')).toContainText('its users were FitBUX employees, not customers');
 });
