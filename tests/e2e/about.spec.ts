@@ -19,6 +19,16 @@ test('about page carries the full experience, education, training, and skills', 
   );
 });
 
+test('the B.A. card gives the completion date that the résumé gives, on both pages', async ({ page }) => {
+  // public/resume.pdf says "B.A. in Business Management Economics, University of California, Santa Cruz, August 2025".
+  for (const path of ['/', '/about/']) {
+    await page.goto(path);
+    const card = page.locator('#education li', { hasText: 'B.A. in Business Management Economics' });
+    await expect(card).toContainText('University of California, Santa Cruz');
+    await expect(card).toContainText('Completed August 2025');
+  }
+});
+
 test('the experience anchor from the home page lands on the timeline', async ({ page }) => {
   await page.goto('/about/#experience-fitbux');
   await expect(page.locator('#experience-fitbux')).toBeInViewport();
